@@ -1,0 +1,15 @@
+﻿@{
+    ViewData["Title"] = "MGO Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to Mountain Goat Outfitters</h1>
+</div>
+
+<a asp-controller="Employee" asp-action="List"
+   class="list-group-item">View Employees</a>
+<a asp-controller="Customer" asp-action="List"
+   class="list-group-item">View Customers</a>
+<a asp-controller="Sales" asp-action="CategorySalesSummary"
+   class="list-group-item">View Sales</a>
+

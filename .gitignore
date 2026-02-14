@@ -52,3 +52,24 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+#excluded by levi
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.suo
+
+# ASP.NET Core
+appsettings.Development.json
+Properties/launchSettings.json
+
+# LibMan
+wwwroot/lib/
+
+# Node
+node_modules/
+
+# Logs
+*.log
